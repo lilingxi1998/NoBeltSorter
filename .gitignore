@@ -1,0 +1,15 @@
+# Build output
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Local BepInEx settings
+*.cfg
+/配置模板/

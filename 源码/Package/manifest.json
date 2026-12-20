@@ -1,0 +1,11 @@
+{
+    "name": "NoBeltSorter",
+    "description": "无带分拣器：无需铺设传送带即可放置分拣器，按住 R 调整吸附点或方向，支持在蓝图复制与粘贴时保留连接。",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/lilingxi1998/NoBeltSorter",
+    "dependencies": [
+        "xiaoye97-BepInEx-5.4.17",
+        "CommonAPI-CommonAPI-1.6.7",
+        "soarqin-UXAssist-1.6.5"
+    ]
+}
